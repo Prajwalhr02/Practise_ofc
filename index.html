@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Practise file</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+<body>
+    <header>
+        <div>
+        <h1>Page Title</h1>
+        <nav >
+            <div class="nav-links">
+            <a href="#intro">Intro</a>
+            <a href="#examples">Examples</a>
+            <a href="#contact">Contact</a>
+            </div>
+        </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Introduction</h2>
+            <p>This is a minimal HTML5 template demonstrating basic syntax and common elements.</p>
+        </section>
+
+        <section id="examples">
+            <h2>Common Elements</h2>
+
+            <h3>Text</h3>
+            <p>Paragraphs use the &lt;p&gt; tag. Use &lt;strong&gt; for strong importance and &lt;em&gt; for emphasis.</p>
+
+            <h3>Lists</h3>
+            <ul>
+                <p>Grocery (unorder list )</p>
+                <li>Cabbage</li>
+                <li>Orange</li>
+                <li>Banana</li>
+            </ul>
+            <ol>
+                <p>Steps to do (Ordered list)</p>
+                <li>Ordered item one</li>
+                <li>Ordered item two</li>
+                <li>Ordered item three</li>
+            </ol>
+
+            <h3>Links & Images</h3>
+            <div id="photo">
+            <a href="https://example.com" >Visit example.com</a><br><br>
+            <img src="https://via.placeholder.com/300x100.png?text=Placeholder" alt="Placeholder image"><br><br>
+            <a href="https://Google.com" target="_blank"> <img src="Logo.jpg" alt="Link Image"  width="250"; height="150" ></a>
+            </div>
+            <div class="pdetails">
+            <h3>Form</h3>
+            <form action="#" method="post">
+                <label for="name">Name</label><br>
+                <input id="name" name="name" type="text" placeholder="Your name"><br><br>
+                <label for="pwd">Password</label><br>
+                <input id="pwd" name="password" type="password" placeholder="Your password"><br><br>
+                <label for="age">Age</label><br>
+                <input id="age" name="age" type="number" placeholder="Your age"><br><br>
+                <label for="Ph_no">number</label><br>
+                <input id="Ph_no" name="Ph_no" type="tel" placeholder="Your phone number"><br><br>
+                <label for="email">Email</label><br>
+                <input id="email" name="email" type="email" placeholder="Your email"><br><br>
+                <label for="msg">Message</label><br>
+                <textarea id="msg" name="message" rows="5" cols="40" placeholder="Write Your message here"></textarea><br><br>
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date"><br><br>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+            </div>
+            <h3>Table</h3>
+            <table width="300" border="2" cellpadding="10" cellspacing="0">
+                <caption>Table</caption>
+                <thead>
+                    <tr><th>#</th><th>Name</th><th>Role</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Alice</td><td>Developer</td></tr>
+                    <tr><td>2</td><td>Bob</td><td>Designer</td></tr>
+                </tbody>
+            </table>
+            <h3>Multimedia</h3>
+            <video width="320" height="240" controls>
+                <source src="sample-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <br><br>
+            <audio controls>
+                <source src="sample-audio.mp3" type="audio/mpeg" >
+                Your browser does not support the audio element.
+            </audio>    
+            <h3>Semantic Elements</h3>
+            <article>
+                <h4>Article Title</h4>
+                <p>This is an example of an article element.</p>
+            </article>
+            <aside>
+                <h4>Aside Title</h4>
+                <p>This is an example of an aside element.</p>
+            </aside>    
+            <br><br>
+            <h3>Store hours</h3>
+            <table border="2" cellpadding="5" cellspacing="1"> 
+                <caption>Store Hours</caption>
+                <tr><th>Day</th><th>Open</th><th>Close</th></tr>
+                <tr><td>Monday</td><td>9:00 AM</td><td>5:00 PM</td></tr>
+                <tr><td>Tuesday</td><td>9:00 AM</td><td>5:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>9:00 AM</td><td>5:00 PM</td></tr>
+                <tr><td>Thursday</td><td>9:00 AM</td><td>5:00 PM</td></tr>
+                <tr><td>Friday</td><td>9:00 AM</td><td>5:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM</td><td>4:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Closed</td><td>Closed</td></tr>
+            </table>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p id="contact">© 2025 —  HTML example</p>
+    </footer>
+</body>
+</html>

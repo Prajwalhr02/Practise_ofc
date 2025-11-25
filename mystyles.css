@@ -1,0 +1,99 @@
+title{
+    color: blue;
+}
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    padding: 1rem;
+    background-color: rgb(244, 244, 244);
+}
+header, main, footer {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+nav a {
+    margin-right: 0.5rem;
+    text-align: center;
+
+}   
+div {
+    border: 2px solid rgb(19, 19, 19);
+    padding: 0px;
+    background-color: aquamarine;
+}
+h1 {
+    text-align: center;
+    color:crimson;
+    font-style: italic;
+    font-size: 50px;
+}
+.nav-links {
+    background-color: lightgrey;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+h2 {
+    color: darkgreen;
+    font-size: 30px;
+}
+h3 {
+    color: darkorange;
+    font-size: 24px;
+}
+p {
+    font-size: 15px;
+    color: darkslategray;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    margin-top: 2rem;
+}
+a {
+    color: darkblue;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}        
+#intro {
+    background-color: lightyellow;
+    padding: 10px;
+    border-radius: 5px;
+}
+#examples {
+    background-color: lightcyan;
+    padding: 10px;
+    border-radius: 5px;
+}
+#contact {
+    background-color: rgb(243, 208, 213);
+    padding: 10px;
+    border-radius: 5px;
+}
+#photo{
+    border: 2px solid black;
+    padding: 5px;
+    background-color: rgb(255, 201, 201);
+}
+.pdetails {
+    border: 2px solid green;
+    padding: 5px;
+    background-color: rgb(201, 255, 216);
+    text-align: justify;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    button {
+        margin-top: 10px;
+        padding: 5px 10px;
+        background-color: darkblue;
+        color: white;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+    }
+}
